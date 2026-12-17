@@ -1,0 +1,20 @@
+h1 {
+    text-align: center;
+    color: lightblue;
+    text-decoration: underline;
+}
+
+body {
+    background-image: url("drum-background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#drumTypes {
+    font-size: 18px;
+    background-color: white;
+}
+
+.famousDrummers {
+    font-size: 14px;
+}

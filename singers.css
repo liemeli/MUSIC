@@ -1,0 +1,72 @@
+#menu {
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+}
+
+/* עיצוב זמרות השנה באמצעות GRID */
+.singers-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.singer-card {
+    border: 1px solid gray;
+    padding: 10px;
+    text-align: center;
+}
+
+.singer-card img {
+    width: 200px;
+    height: 200px;
+}
+
+/* עיצוב זמרי השנה באמצעות FLOAT */
+.singers-float {
+    width: 19%;
+    float: right;
+    margin: 5px;
+    text-align: center;
+}
+
+.singers-float img {
+    width: 100%;
+}
+
+/* כרטיס עדן חסון – פי 2 */
+.eden {
+    width: 38%;
+}
+
+.singers-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 1200px) {
+    .singers-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .singers-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .singers-float {
+        width: 100%;
+        float: none;
+        margin: 5px 0;
+    }
+
+    .eden {
+        width: 100%;
+    }
+
+    img {
+        display: none;
+    }
+}

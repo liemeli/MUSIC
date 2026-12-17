@@ -1,0 +1,64 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 10px;
+}
+
+.container div {
+    padding: 30px;
+    text-align: center;
+}
+
+.blue {
+    background-color: blue;
+    grid-column: span 6;
+}
+
+.yellow {
+    background-color: yellow;
+    grid-column: span 4;
+}
+
+.green {
+    background-color: green;
+    grid-column: span 8;
+}
+
+.light-green {
+    background-color: lightgreen;
+    grid-column: span 4;
+}
+
+.orange {
+    background-color: orange;
+    grid-column: span 3;
+}
+
+.gray {
+    background-color: gray;
+    grid-column: span 12;
+}
+
+@media (max-width: 900px) {
+
+    .blue,
+    .yellow,
+    .gray {
+        grid-column: span 12;
+    }
+
+    .green,
+    .light-green,
+    .orange {
+        display: none;
+    }
+
+}
